@@ -1,0 +1,72 @@
+{{> head }}
+{{> header }}
+
+<main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <h1>About {{ business.name }}</h1>
+      <p>{{ about.lead }}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div class="about-body">
+        <h2>Our Story</h2>
+        <p>{{ about.story }}</p>
+        <!-- IF about.mission -->
+        <h2>Our Mission</h2>
+        <p>{{ about.mission }}</p>
+        <!-- ENDIF about.mission -->
+      </div>
+      <aside class="about-side">
+        <div class="fact-box">
+          <!-- IF business.yearEstablished -->
+          <div class="fact"><span class="fact-num">{{ business.yearEstablished }}</span><span class="fact-label">Established</span></div>
+          <!-- ENDIF business.yearEstablished -->
+          <!-- LOOP about.stats -->
+          <div class="fact"><span class="fact-num">{{ item.number }}</span><span class="fact-label">{{ item.label }}</span></div>
+          <!-- ENDLOOP about.stats -->
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS / WHY US -->
+  <!-- IF about.credentials -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head"><h2>Why Choose Us</h2></div>
+      <div class="grid grid-2">
+        <!-- LOOP about.credentials -->
+        <div class="cred-item">
+          <span class="cred-check" aria-hidden="true">&#10003;</span>
+          <div>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.text }}</p>
+          </div>
+        </div>
+        <!-- ENDLOOP about.credentials -->
+      </div>
+    </div>
+  </section>
+  <!-- ENDIF about.credentials -->
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>{{ cta.headline }}</h2>
+        <p>{{ cta.subhead }}</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light btn-lg" href="contact.html">{{ cta.buttonText }}</a>
+        <a class="btn btn-ghost-light btn-lg" href="tel:{{ contact.phoneTel }}">{{ contact.phoneDisplay }}</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+{{> footer }}

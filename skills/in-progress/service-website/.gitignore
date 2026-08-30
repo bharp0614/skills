@@ -1,0 +1,8 @@
+# Per-client working files: never commit real client data.
+intake/clients/
+dist/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+node_modules/

@@ -1,0 +1,98 @@
+{{> head }}
+{{> header }}
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" style="background-image: linear-gradient(rgba(15,23,42,.62), rgba(15,23,42,.72)), url('assets/img/{{ hero.image }}');">
+    <div class="container hero-inner">
+      <p class="hero-eyebrow">{{ business.tagline }}</p>
+      <h1 class="hero-title">{{ hero.headline }}</h1>
+      <p class="hero-subhead">{{ hero.subhead }}</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="contact.html">{{ hero.ctaText }}</a>
+        <a class="btn btn-ghost btn-lg" href="tel:{{ contact.phoneTel }}">Call {{ contact.phoneDisplay }}</a>
+      </div>
+      <!-- IF trustBadges -->
+      <ul class="hero-badges">
+        <!-- LOOP trustBadges -->
+        <li>{{ item.label }}</li>
+        <!-- ENDLOOP trustBadges -->
+      </ul>
+      <!-- ENDIF trustBadges -->
+    </div>
+  </section>
+
+  <!-- VALUE PROPS -->
+  <!-- IF valueProps -->
+  <section class="section value-props">
+    <div class="container">
+      <div class="grid grid-3">
+        <!-- LOOP valueProps -->
+        <div class="value-card">
+          <span class="value-icon" aria-hidden="true">{{ item.icon }}</span>
+          <h2 class="value-title">{{ item.title }}</h2>
+          <p>{{ item.text }}</p>
+        </div>
+        <!-- ENDLOOP valueProps -->
+      </div>
+    </div>
+  </section>
+  <!-- ENDIF valueProps -->
+
+  <!-- SERVICES OVERVIEW -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>What We Do</h2>
+        <p>{{ services.intro }}</p>
+      </div>
+      <div class="grid grid-3">
+        <!-- LOOP services.items -->
+        <article class="service-card">
+          <h3>{{ item.name }}</h3>
+          <p>{{ item.shortDesc }}</p>
+          <a class="link-arrow" href="services.html#{{ item.slug }}">Learn more &rarr;</a>
+        </article>
+        <!-- ENDLOOP services.items -->
+      </div>
+      <div class="center">
+        <a class="btn btn-primary" href="services.html">See All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <!-- IF testimonials -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-head"><h2>What Our Customers Say</h2></div>
+      <div class="grid grid-3">
+        <!-- LOOP testimonials -->
+        <figure class="testimonial">
+          <blockquote>&ldquo;{{ item.quote }}&rdquo;</blockquote>
+          <figcaption>&mdash; {{ item.author }}<!-- IF item.location -->, {{ item.location }}<!-- ENDIF item.location --></figcaption>
+        </figure>
+        <!-- ENDLOOP testimonials -->
+      </div>
+    </div>
+  </section>
+  <!-- ENDIF testimonials -->
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>{{ cta.headline }}</h2>
+        <p>{{ cta.subhead }}</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light btn-lg" href="contact.html">{{ cta.buttonText }}</a>
+        <a class="btn btn-ghost-light btn-lg" href="tel:{{ contact.phoneTel }}">{{ contact.phoneDisplay }}</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+{{> footer }}

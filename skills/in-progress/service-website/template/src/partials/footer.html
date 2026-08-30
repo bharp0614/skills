@@ -1,0 +1,53 @@
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <span class="brand-name footer-brand">{{ business.name }}</span>
+        <p class="footer-tagline">{{ business.tagline }}</p>
+        <!-- IF business.licenseNumber -->
+        <p class="footer-license">License #{{ business.licenseNumber }}</p>
+        <!-- ENDIF business.licenseNumber -->
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-list">
+          <li><a href="tel:{{ contact.phoneTel }}">{{ contact.phoneDisplay }}</a></li>
+          <li><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></li>
+          <!-- IF contact.addressOneLine -->
+          <li>{{ contact.addressOneLine }}</li>
+          <!-- ENDIF contact.addressOneLine -->
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Hours</h3>
+        <ul class="footer-list">
+          <!-- LOOP contact.hours -->
+          <li><span class="hours-day">{{ item.day }}</span> {{ item.time }}</li>
+          <!-- ENDLOOP contact.hours -->
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Service Area</h3>
+        <p class="footer-area">{{ serviceArea.citiesText }}</p>
+        <!-- IF social -->
+        <div class="footer-social">
+          <!-- IF social.facebook --><a href="{{ social.facebook }}" aria-label="Facebook">Facebook</a><!-- ENDIF social.facebook -->
+          <!-- IF social.instagram --><a href="{{ social.instagram }}" aria-label="Instagram">Instagram</a><!-- ENDIF social.instagram -->
+          <!-- IF social.google --><a href="{{ social.google }}" aria-label="Google Business Profile">Google</a><!-- ENDIF social.google -->
+        </div>
+        <!-- ENDIF social -->
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; {{ meta.year }} {{ business.name }}. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+{{> head }}
+{{> header }}
+
+<main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact {{ business.name }}</h1>
+      <p>{{ contact.intro }}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+
+      <!-- CONTACT DETAILS -->
+      <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Phone</span>
+            <a href="tel:{{ contact.phoneTel }}">{{ contact.phoneDisplay }}</a>
+          </li>
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:{{ contact.email }}">{{ contact.email }}</a>
+          </li>
+          <!-- IF contact.addressOneLine -->
+          <li>
+            <span class="contact-label">Address</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query={{ contact.mapsQuery }}" target="_blank" rel="noopener">{{ contact.addressOneLine }}</a>
+          </li>
+          <!-- ENDIF contact.addressOneLine -->
+        </ul>
+
+        <h3>Hours</h3>
+        <ul class="hours-list">
+          <!-- LOOP contact.hours -->
+          <li><span class="hours-day">{{ item.day }}</span><span>{{ item.time }}</span></li>
+          <!-- ENDLOOP contact.hours -->
+        </ul>
+      </div>
+
+      <!-- CONTACT FORM
+           The form posts to the CLIENT'S OWN endpoint (see content-config.json ->
+           form.action). Using the client's own Formspree / Web3Forms / provider key
+           means no dependency on Indy CoCreator. If left blank, the form falls back
+           to a mailto: link so it still works out of the box. -->
+      <div class="contact-form-wrap">
+        <h2>Request a Quote</h2>
+        <form
+          class="contact-form"
+          action="{{ form.action }}"
+          method="POST"
+          data-fallback-email="{{ contact.email }}"
+        >
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Select a service&hellip;</option>
+              <!-- LOOP services.items -->
+              <option value="{{ item.name }}">{{ item.name }}</option>
+              <!-- ENDLOOP services.items -->
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">How can we help?</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <!-- Honeypot spam trap (hidden from humans) -->
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button type="submit" class="btn btn-primary btn-lg btn-block">{{ form.submitText }}</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <!-- IF contact.mapEmbedUrl -->
+  <section class="map-section">
+    <iframe
+      title="Service area map for {{ business.name }}"
+      src="{{ contact.mapEmbedUrl }}"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </section>
+  <!-- ENDIF contact.mapEmbedUrl -->
+
+</main>
+
+{{> footer }}

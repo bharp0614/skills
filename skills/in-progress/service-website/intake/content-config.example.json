@@ -1,0 +1,163 @@
+{
+  "business": {
+    "name": "Summit Comfort Heating & Cooling",
+    "tagline": "Indy's trusted HVAC team since 2009",
+    "legalName": "Summit Comfort HVAC LLC",
+    "yearEstablished": "2009",
+    "licenseNumber": "IN-HVAC-48213",
+    "schemaType": "HVACBusiness"
+  },
+
+  "brand": {
+    "primaryColor": "#0b6b5b",
+    "accentColor": "#f4a723",
+    "logoInitials": "SC"
+  },
+
+  "contact": {
+    "phone": "+1-317-555-0142",
+    "phoneDisplay": "(317) 555-0142",
+    "email": "hello@summitcomfortindy.com",
+    "intro": "Have a heating or cooling problem? Call us or send a message and we’ll get back to you the same business day.",
+    "address": {
+      "street": "4820 W Market St",
+      "city": "Indianapolis",
+      "state": "IN",
+      "zip": "46222",
+      "country": "US"
+    },
+    "hours": [
+      { "day": "Mon–Fri", "time": "7:00 AM – 7:00 PM" },
+      { "day": "Saturday", "time": "8:00 AM – 4:00 PM" },
+      { "day": "Sunday", "time": "Emergency service only" }
+    ],
+    "mapEmbedUrl": ""
+  },
+
+  "serviceArea": {
+    "intro": "We proudly serve homeowners and small businesses across the Indianapolis metro.",
+    "cities": ["Indianapolis", "Carmel", "Fishers", "Greenwood", "Avon", "Brownsburg", "Plainfield", "Zionsville"],
+    "radiusText": "Not sure if you’re in our area? Give us a call, we serve most of Marion County and surrounding suburbs."
+  },
+
+  "hero": {
+    "headline": "Reliable Heating & Cooling You Can Count On",
+    "subhead": "Fast, honest HVAC repair, maintenance, and installation from a licensed local team that treats your home like our own.",
+    "ctaText": "Get a Free Estimate",
+    "image": "hero.svg"
+  },
+
+  "trustBadges": [
+    { "label": "Licensed & Insured" },
+    { "label": "24/7 Emergency Service" },
+    { "label": "Upfront Pricing" },
+    { "label": "5-Star Rated Locally" }
+  ],
+
+  "valueProps": [
+    { "icon": "⚙️", "title": "Same-Day Repairs", "text": "Most repair calls are handled the same day, so your home is comfortable again fast." },
+    { "icon": "💲", "title": "Upfront, Honest Pricing", "text": "You approve a flat price before we start. No surprises, no pressure, no hidden fees." },
+    { "icon": "🛡️", "title": "Licensed & Guaranteed", "text": "Fully licensed and insured technicians, and every job is backed by our workmanship guarantee." }
+  ],
+
+  "services": {
+    "intro": "From emergency repairs to full-system installs, we keep Indy homes comfortable year-round.",
+    "items": [
+      {
+        "name": "AC Repair & Installation",
+        "slug": "ac-repair",
+        "shortDesc": "Fast air-conditioning repair and efficient new-system installs sized right for your home.",
+        "longDesc": "When your AC quits on the hottest day of the year, we get it running again fast. We diagnose the real problem, quote a flat price before we start, and repair or replace only what’s needed. Planning a new system? We’ll size it correctly and walk you through efficient, budget-friendly options.",
+        "bullets": ["Emergency AC repair", "New AC installation", "Coolant & refrigerant service", "High-efficiency upgrades"]
+      },
+      {
+        "name": "Furnace & Heating",
+        "slug": "heating",
+        "shortDesc": "Keep your family warm with dependable furnace repair, tune-ups, and replacements.",
+        "longDesc": "Indiana winters are no joke. Our team services all major furnace brands, catches small problems before they become expensive breakdowns, and installs high-efficiency heating systems that lower your energy bills. Same-day emergency heat is available when you need it most.",
+        "bullets": ["Furnace repair & replacement", "Heat pump service", "Seasonal tune-ups", "Emergency heat"]
+      },
+      {
+        "name": "Maintenance Plans",
+        "slug": "maintenance",
+        "shortDesc": "Affordable annual plans that keep your system efficient and extend its lifespan.",
+        "longDesc": "A well-maintained system runs longer, breaks down less, and costs less to operate. Our maintenance members get priority scheduling, two seasonal tune-ups a year, and discounts on any repairs, an easy way to protect your investment and avoid surprise breakdowns.",
+        "bullets": ["Two tune-ups per year", "Priority scheduling", "Repair discounts", "Extended equipment life"]
+      },
+      {
+        "name": "Indoor Air Quality",
+        "slug": "air-quality",
+        "shortDesc": "Breathe easier with air purification, humidity control, and duct solutions.",
+        "longDesc": "The air inside your home can be dirtier than the air outside. We help families breathe easier with whole-home air purifiers, humidifiers and dehumidifiers, and duct cleaning and sealing that improves comfort and efficiency in every room.",
+        "bullets": ["Whole-home air purifiers", "Humidity control", "Duct cleaning & sealing", "Allergy & dust reduction"]
+      }
+    ]
+  },
+
+  "testimonials": [
+    { "quote": "Our AC died during a July heat wave and Summit had a tech out the same afternoon. Fair price, super friendly, fixed fast.", "author": "Danielle R.", "location": "Fishers" },
+    { "quote": "They installed a new furnace for us and beat every other quote. No pressure, just honest advice. Highly recommend.", "author": "Marcus T.", "location": "Greenwood" },
+    { "quote": "I’m on their maintenance plan and it’s paid for itself. They catch little things before they turn into big repair bills.", "author": "Priya S.", "location": "Carmel" }
+  ],
+
+  "about": {
+    "lead": "A family-owned HVAC company built on honest work and neighbors helping neighbors.",
+    "story": "Summit Comfort started in 2009 with one van, one technician, and a simple belief: treat every home like it’s your own and always quote an honest price. Fifteen years later we’re a full team of licensed technicians serving the whole Indianapolis metro, but that founding promise hasn’t changed. We’re still the company that shows up on time, explains what’s really going on, and never sells you something you don’t need.",
+    "mission": "To keep Indy families comfortable and safe with dependable HVAC service, transparent pricing, and workmanship we stand behind, every visit, every season.",
+    "stats": [
+      { "number": "15+", "label": "Years in Business" },
+      { "number": "9,000+", "label": "Homes Served" },
+      { "number": "4.9★", "label": "Average Review" }
+    ],
+    "credentials": [
+      { "title": "Licensed & Insured", "text": "Fully licensed HVAC contractor (IN-HVAC-48213) and insured for your protection." },
+      { "title": "Upfront Flat Pricing", "text": "You approve the price before any work begins, no hourly surprises." },
+      { "title": "Trained, Background-Checked Techs", "text": "Every technician is certified, uniformed, and background-checked." },
+      { "title": "Workmanship Guarantee", "text": "If something isn’t right, we come back and make it right. Simple as that." }
+    ]
+  },
+
+  "cta": {
+    "headline": "Ready for reliable comfort?",
+    "subhead": "Get a free, no-pressure estimate today.",
+    "buttonText": "Request a Free Estimate"
+  },
+
+  "social": {
+    "facebook": "https://facebook.com/",
+    "instagram": "",
+    "google": "https://www.google.com/maps"
+  },
+
+  "form": {
+    "action": "https://formspree.io/f/REPLACE_WITH_CLIENT_KEY",
+    "submitText": "Send Request"
+  },
+
+  "seo": {
+    "siteUrl": "https://www.summitcomfortindy.com",
+    "metaDescription": "Summit Comfort Heating & Cooling provides trusted HVAC repair, installation, and maintenance across Indianapolis and the surrounding metro. Licensed, insured, and upfront pricing.",
+    "pages": {
+      "index": {
+        "title": "Summit Comfort Heating & Cooling | Indianapolis HVAC Repair & Install",
+        "description": "Trusted, licensed HVAC repair, installation, and maintenance in Indianapolis. Same-day service and upfront pricing. Call (317) 555-0142.",
+        "canonical": "https://www.summitcomfortindy.com/"
+      },
+      "services": {
+        "title": "HVAC Services in Indianapolis | Summit Comfort Heating & Cooling",
+        "description": "AC repair, furnace service, maintenance plans, and indoor air quality solutions for Indianapolis homeowners. Licensed and insured.",
+        "canonical": "https://www.summitcomfortindy.com/services.html"
+      },
+      "about": {
+        "title": "About Us | Summit Comfort Heating & Cooling, Indianapolis",
+        "description": "A family-owned Indianapolis HVAC company serving the metro since 2009 with honest pricing and guaranteed workmanship.",
+        "canonical": "https://www.summitcomfortindy.com/about.html"
+      },
+      "contact": {
+        "title": "Contact | Summit Comfort Heating & Cooling, Indianapolis HVAC",
+        "description": "Contact Summit Comfort Heating & Cooling for HVAC service in Indianapolis. Call (317) 555-0142 or request a free estimate online.",
+        "canonical": "https://www.summitcomfortindy.com/contact.html"
+      }
+    }
+  }
+}

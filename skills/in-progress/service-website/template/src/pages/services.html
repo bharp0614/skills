@@ -1,0 +1,70 @@
+{{> head }}
+{{> header }}
+
+<main id="main">
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Our Services</h1>
+      <p>{{ services.intro }}</p>
+    </div>
+  </section>
+
+  <!-- SERVICE DETAIL LIST -->
+  <section class="section">
+    <div class="container">
+      <div class="service-list">
+        <!-- LOOP services.items -->
+        <article class="service-detail" id="{{ item.slug }}">
+          <div class="service-detail-body">
+            <h2>{{ item.name }}</h2>
+            <p>{{ item.longDesc }}</p>
+            <!-- IF item.bullets -->
+            <ul class="check-list">
+              <!-- LOOP item.bullets -->
+              <li>{{ value }}</li>
+              <!-- ENDLOOP item.bullets -->
+            </ul>
+            <!-- ENDIF item.bullets -->
+            <a class="btn btn-primary" href="contact.html">Request {{ item.name }}</a>
+          </div>
+        </article>
+        <!-- ENDLOOP services.items -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section class="section section-alt">
+    <div class="container center">
+      <h2>Areas We Serve</h2>
+      <p class="area-lead">{{ serviceArea.intro }}</p>
+      <ul class="area-chips">
+        <!-- LOOP serviceArea.cities -->
+        <li>{{ value }}</li>
+        <!-- ENDLOOP serviceArea.cities -->
+      </ul>
+      <!-- IF serviceArea.radiusText -->
+      <p class="area-note">{{ serviceArea.radiusText }}</p>
+      <!-- ENDIF serviceArea.radiusText -->
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>{{ cta.headline }}</h2>
+        <p>{{ cta.subhead }}</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light btn-lg" href="contact.html">{{ cta.buttonText }}</a>
+        <a class="btn btn-ghost-light btn-lg" href="tel:{{ contact.phoneTel }}">{{ contact.phoneDisplay }}</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+{{> footer }}

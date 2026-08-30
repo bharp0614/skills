@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ pageSeo.title }}</title>
+  <meta name="description" content="{{ pageSeo.description }}" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="{{ pageSeo.canonical }}" />
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="{{ business.name }}" />
+  <meta property="og:title" content="{{ pageSeo.title }}" />
+  <meta property="og:description" content="{{ pageSeo.description }}" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- Brand theming: driven entirely by the client's content config.
+       Injected AFTER the stylesheet so these values override the CSS defaults.
+       Editing these two values in content-config.json restyles the whole site. -->
+  <style>
+    :root {
+      --brand-primary: {{ brand.primaryColor }};
+      --brand-accent: {{ brand.accentColor }};
+    }
+  </style>
+
+  <!-- LocalBusiness structured data for local SEO -->
+  <script type="application/ld+json">
+{{{ generated.jsonLd }}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>

@@ -1,0 +1,118 @@
+{
+  "_comment": "Copy this file per client (e.g. intake/clients/<slug>.json) and fill every field from the intake questionnaire. Delete this _comment line. See content-config.example.json for a complete worked example. Fields left as \"\" or [] are simply omitted from the site.",
+
+  "business": {
+    "name": "",
+    "tagline": "",
+    "legalName": "",
+    "yearEstablished": "",
+    "licenseNumber": "",
+    "schemaType": "LocalBusiness"
+  },
+
+  "brand": {
+    "primaryColor": "#1f6feb",
+    "accentColor": "#f59e0b",
+    "logoInitials": ""
+  },
+
+  "contact": {
+    "phone": "",
+    "phoneDisplay": "",
+    "email": "",
+    "intro": "",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": "",
+      "country": "US"
+    },
+    "hours": [
+      { "day": "Mon–Fri", "time": "" },
+      { "day": "Saturday", "time": "" },
+      { "day": "Sunday", "time": "" }
+    ],
+    "mapEmbedUrl": ""
+  },
+
+  "serviceArea": {
+    "intro": "",
+    "cities": [],
+    "radiusText": ""
+  },
+
+  "hero": {
+    "headline": "",
+    "subhead": "",
+    "ctaText": "Get a Free Estimate",
+    "image": "hero.svg"
+  },
+
+  "trustBadges": [
+    { "label": "" }
+  ],
+
+  "valueProps": [
+    { "icon": "", "title": "", "text": "" },
+    { "icon": "", "title": "", "text": "" },
+    { "icon": "", "title": "", "text": "" }
+  ],
+
+  "services": {
+    "intro": "",
+    "items": [
+      {
+        "name": "",
+        "slug": "",
+        "shortDesc": "",
+        "longDesc": "",
+        "bullets": ["", "", ""]
+      }
+    ]
+  },
+
+  "testimonials": [
+    { "quote": "", "author": "", "location": "" }
+  ],
+
+  "about": {
+    "lead": "",
+    "story": "",
+    "mission": "",
+    "stats": [
+      { "number": "", "label": "" }
+    ],
+    "credentials": [
+      { "title": "", "text": "" }
+    ]
+  },
+
+  "cta": {
+    "headline": "",
+    "subhead": "",
+    "buttonText": "Request a Free Estimate"
+  },
+
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "google": ""
+  },
+
+  "form": {
+    "action": "https://formspree.io/f/REPLACE_WITH_CLIENT_KEY",
+    "submitText": "Send Request"
+  },
+
+  "seo": {
+    "siteUrl": "",
+    "metaDescription": "",
+    "pages": {
+      "index":    { "title": "", "description": "", "canonical": "" },
+      "services": { "title": "", "description": "", "canonical": "" },
+      "about":    { "title": "", "description": "", "canonical": "" },
+      "contact":  { "title": "", "description": "", "canonical": "" }
+    }
+  }
+}
